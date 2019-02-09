@@ -3,4 +3,5 @@
 * https://github.com/indy256/olymp-docs/blob/master/notebooks/codebook.pdf
 
 
+https://github.com/indy256/olymp-docs
 https://github.com/indy256/olymp-docs/tree/master/notebooks

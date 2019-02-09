@@ -27,3 +27,16 @@
   * http://codeforces.com/contest/150/problem/E
   * http://codeforces.com/contest/348/problem/E
   * https://www.hackerrank.com/challenges/bst-maintenance/problem
+
+* Dynamic Convex Hull
+  * https://codeforces.com/blog/entry/63823
+  * https://github.com/kth-competitive-programming/kactl/blob/master/content/data-structures/LineContainer.h
+  * https://cp-algorithms.com/geometry/convex_hull_trick.html
+  * https://github.com/zimpha/algorithmic-library/blob/master/data-structure/DynamicConvexHull.cc
+  * https://github.com/jakobkogler/Algorithm-DataStructures/blob/master/DP/LiChaoTreeDynamic.h
+  * https://github.com/tzupengwang/PECaveros/blob/master/codebook/dataStructure/LiChaoST.cpp
+  * https://github.com/indy256/olymp-docs/blob/master/notebooks/teamnote.pdf
+  * https://github.com/indy256/olymp-docs/blob/master/notebooks/kactl.pdf
+  * https://www.codechef.com/viewsolution/19207670
+  * https://github.com/niklasb/contest-algos/blob/master/convex_hull/dynamic.cpp
+  * https://codeforces.com/blog/entry/11155?#comment-162462

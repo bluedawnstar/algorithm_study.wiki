@@ -16,3 +16,14 @@
 
 * Bit Magic
   * https://graphics.stanford.edu/~seander/bithacks.html
+
+* Centroid Decomposition
+  * http://codeforces.com/contest/766/problem/E
+  * http://codeforces.com/contest/716/problem/E
+  * http://codeforces.com/contest/161/problem/D
+  * http://codeforces.com/contest/776/problem/F
+  * http://codeforces.com/contest/379/problem/F
+  * http://codeforces.com/contest/293/problem/E
+  * http://codeforces.com/contest/150/problem/E
+  * http://codeforces.com/contest/348/problem/E
+  * https://www.hackerrank.com/challenges/bst-maintenance/problem

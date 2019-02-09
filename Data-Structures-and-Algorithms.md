@@ -1,5 +1,8 @@
-* Great Website
+* Great Websites
   * https://cp-algorithms.com/
+  * https://github.com/kth-competitive-programming/kactl/tree/master/content
+  * https://github.com/indy256/codelibrary
+  * https://github.com/indy256/olymp-docs
 
 * DS and Algorithm Lists
   * https://discuss.codechef.com/questions/48877/data-structures-and-algorithms?fbclid=IwAR0pGEpHa4Cq4OLVV6cgxjPbYB1tekwhQEet5AhBQ1nMn7vNHYcB0mMMOWQ
